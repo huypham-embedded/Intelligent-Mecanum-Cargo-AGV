@@ -1,0 +1,44 @@
+# Automated Guided Vehicle (AGV) for Cargo Transport Using Mecanum Wheels
+
+## 1. Project Overview
+
+This project focuses on the simulation of an Automated Guided Vehicle (AGV) equipped with Mecanum wheels, designed for cargo transport applications.
+
+The robot features a four-wheel Mecanum drive system, enabling omnidirectional movement—including forward, backward, lateral (sideways) motion, and on-the-spot rotation.
+
+## 2. Project Objectives
+
+- Develop a mathematical model for a four-wheeled Mecanum robot.
+- Simulate the robot's motion using MATLAB software.
+- Construct a robot model within the Simulink environment.
+- Implement a motion control system based on PID controllers.
+- Develop algorithms for path planning and obstacle avoidance.
+- Evaluate the robot's operational performance through simulation.
+
+## 3. Tools and Technologies
+
+- MATLAB R2024b
+- Simulink
+- Git and GitHub
+- Generative AI (to support research and development)
+
+## 4. Key Development Stages
+
+1. Mecanum wheel kinematics.
+2. Robot modeling and simulation.
+3. Modeling of the cargo transport process.
+4. Motion control using PID controllers.
+5. Path planning using the A* algorithm.
+6. Obstacle avoidance.
+7. System integration and performance evaluation.
+
+## 5. Expected Deliverables
+
+- MATLAB source code.
+- Simulink simulation model.
+- Visualizations of the robot's movement trajectories.
+- Simulation data and performance evaluation metrics.
+- Technical documentation.
+- Project demonstration video. ## 6. Project Status
+
+Currently in the initial development and preparation phase.
